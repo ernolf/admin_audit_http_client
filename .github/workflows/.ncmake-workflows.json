@@ -1,7 +1,7 @@
 {
   "block-unconventional-commits.yml": {
-    "hash": "e1d854cced0b0bebfb49e695dd706114fa3634c2d1af1b88f480216a21f72efb",
-    "sha": "4972f8bb33dbeef4ff141444c50ad49adf6cb93d",
+    "hash": "2322de719494281863b4efdf37b14116c22ac589fdf70a4f3958b1727c378771",
+    "sha": "db17daa413522a52f79daf7c74702096033410db",
     "source": "nextcloud"
   },
   "branch-cleanup.yml": {
@@ -15,23 +15,23 @@
     "source": "ncmake"
   },
   "lint-info-xml.yml": {
-    "hash": "629ecc8bed8b31c8271dff087b6d27a0c20abc50ede536cfb6460d7b5ee9b7ed",
-    "sha": "8e6968c9160c9904e43c917e67cb88dd54114e97",
+    "hash": "c28dc6ced63589907622a32c7c9cba6211805e367845be9921bf7b98f6c77b81",
+    "sha": "3ad7eacdedde0b974dfca69a3ff99adff0fbac2f",
     "source": "nextcloud"
   },
   "lint-php-cs.yml": {
-    "hash": "6085b35f3a56cd0c90c5a5c7cd1804e67bb9f6735eddfdd888d7d15ed3ce9814",
-    "sha": "b833e43ed39be0acf8715254d8d71905d77759e4",
+    "hash": "984595cb0cdc0890f7bec950ffd8821b9ad96949b8acf9d72ab3674c9c762a84",
+    "sha": "f7f5d2618d6e59f2d316d6a012d2f6d24d11f64e",
     "source": "nextcloud"
   },
   "lint-php.yml": {
-    "hash": "3864b701f592014f76d01d69bff7d42acf436777d1c2421aa658af1fd71d83b0",
-    "sha": "8248a8a4deb27953819241b271287a9291b2d58a",
+    "hash": "0465507ffccdd64dd4f0c9bac4722b06492515d9ce66f4b3ea446588a70bfaf7",
+    "sha": "59ac229ce72aaf0d3a45cdfc0c7ef83634b72039",
     "source": "nextcloud"
   },
   "psalm.yml": {
-    "hash": "5e228bcf2c3b36cb60dfb9a452e236aac2d9dea1784f97cae316c9991fb1772d",
-    "sha": "678689ddc5397909198a6002b237b6c641ff11d6",
+    "hash": "a79d88f0ca5d8abfa6359bcc62a01f63f5a3fc08f159ad2e657837d342b9c572",
+    "sha": "6cb939ab20d9f3a582f945fa0e93db1cb8c06c8d",
     "source": "nextcloud"
   },
   "release.yml": {
@@ -40,8 +40,8 @@
     "source": "ncmake"
   },
   "reuse.yml": {
-    "hash": "7507fa539b8cdec70a5de786fbac4e38f1e53f9df404dbfc75bb2fe7950bc010",
-    "sha": "67fdafc440e24937ece9f2f16d7f2c2df2c7efa5",
+    "hash": "277bfa7fa3226c846b69c3bd1761d7c329be844bd8d39c0504fc817bb55da131",
+    "sha": "b3248a5f6e6f881a06686f8c7f5e4ffe722b12ab",
     "source": "nextcloud"
   },
   "workflow-updater.yml": {
