@@ -14,20 +14,45 @@
     "sha": "c85035df1790e19326da69f0fef0345e8c50f585",
     "source": "ncmake"
   },
+  "lint-actions.yml": {
+    "hash": "3eb3f9b51012d60850709008d23eec2d1ab4c17c7589d828e3249d7a65955806",
+    "sha": "a82f52ef72740cf6134ab3cb9a4226fdf56c37c0",
+    "source": "ncmake"
+  },
   "lint-info-xml.yml": {
     "hash": "c28dc6ced63589907622a32c7c9cba6211805e367845be9921bf7b98f6c77b81",
     "sha": "3ad7eacdedde0b974dfca69a3ff99adff0fbac2f",
     "source": "nextcloud"
+  },
+  "lint-markdown.yml": {
+    "hash": "62a43447d84e3b6810547bce9f459e9e261abbe92766121964a963515060c7c0",
+    "sha": "77db0e822a1e99ebf3db53609e05b8668f55ab18",
+    "source": "ncmake"
   },
   "lint-php-cs.yml": {
     "hash": "984595cb0cdc0890f7bec950ffd8821b9ad96949b8acf9d72ab3674c9c762a84",
     "sha": "f7f5d2618d6e59f2d316d6a012d2f6d24d11f64e",
     "source": "nextcloud"
   },
+  "lint-php-syntax.yml": {
+    "hash": "0d250ee2a008ee9fc96a6c491e1d3dda932291857277a10c02a91edbebe4c504",
+    "sha": "5e4cb78a65d74f7d7c1511c085bca696af39733c",
+    "source": "ncmake"
+  },
   "lint-php.yml": {
     "hash": "0465507ffccdd64dd4f0c9bac4722b06492515d9ce66f4b3ea446588a70bfaf7",
     "sha": "59ac229ce72aaf0d3a45cdfc0c7ef83634b72039",
     "source": "nextcloud"
+  },
+  "lint-version.yml": {
+    "hash": "b62001b511599662b3f314922f8357c816268523bba0ea554ae2ddee3bb8b17e",
+    "sha": "0c6b7b5191c02d24268ce3b76e4e710bdf6b02bf",
+    "source": "ncmake"
+  },
+  "lint-yaml.yml": {
+    "hash": "3b962c85b87e6cb8bb4a3fcac1a55cdeb843861327ebd00b8172891e64e0007d",
+    "sha": "8c0e719d3e84f9eb591c7651ce72645fd85f8988",
+    "source": "ncmake"
   },
   "psalm.yml": {
     "hash": "a79d88f0ca5d8abfa6359bcc62a01f63f5a3fc08f159ad2e657837d342b9c572",
@@ -45,8 +70,8 @@
     "source": "nextcloud"
   },
   "workflow-updater.yml": {
-    "hash": "1c15731b998a5595779e76596546326543ccc9e9d549f1097513284c0fcae8a5",
-    "sha": "1776813904581e87d486eca748ebc5f13f6e91de",
+    "hash": "6151b05c1f7c17431353afc15a984a5ccae7c7150bac510dc087ebe7dcf8567e",
+    "sha": "43597ad5a4ff1d3521eda857e89b976e72f36610",
     "source": "ncmake"
   }
 }
