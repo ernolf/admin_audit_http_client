@@ -29,14 +29,44 @@
     "sha": "a82f52ef72740cf6134ab3cb9a4226fdf56c37c0",
     "source": "ncmake"
   },
+  "lint-deps.yml": {
+    "hash": "9a02abfe049c924450e67afbb43784b1d66da25299c670855e24b02856188a58",
+    "sha": "775f33cee419ef25f763e1d13b93aa0f6fbaedff",
+    "source": "ncmake"
+  },
+  "lint-info-xml-classes.yml": {
+    "hash": "395cd4f8477b719400c1b131b93ea81d486734686e792450b9b388746f61b87c",
+    "sha": "672dbee83bc0eb169bc5fdf6fb10ea68635e2b76",
+    "source": "ncmake"
+  },
   "lint-info-xml.yml": {
     "hash": "c28dc6ced63589907622a32c7c9cba6211805e367845be9921bf7b98f6c77b81",
     "sha": "3ad7eacdedde0b974dfca69a3ff99adff0fbac2f",
     "source": "nextcloud"
   },
+  "lint-licences.yml": {
+    "hash": "35e61c522fadd2414bfaf879aaf83067a153c52ae7aff9311cb30efa1574d64f",
+    "sha": "12d09b47cee75d548fce934d65e836a520671cbd",
+    "source": "ncmake"
+  },
   "lint-markdown.yml": {
     "hash": "62a43447d84e3b6810547bce9f459e9e261abbe92766121964a963515060c7c0",
     "sha": "77db0e822a1e99ebf3db53609e05b8668f55ab18",
+    "source": "ncmake"
+  },
+  "lint-migrations.yml": {
+    "hash": "6fefca45e6f7dea8fe253ee3c5244dc1ec05733efdea2e87e4278073de3dc841",
+    "sha": "d9de2e78b53de8a1c999e19916fcfd892e9d1187",
+    "source": "ncmake"
+  },
+  "lint-ocp.yml": {
+    "hash": "7e1ccddc1bcca5b1c1aaca13e3bc93d4041a22d3c7c8aa13fcaadc87e95fc596",
+    "sha": "9fcac75971c926c12bd350e5d579556264008edf",
+    "source": "ncmake"
+  },
+  "lint-openapi.yml": {
+    "hash": "acdf4f710322531977c2b218a7060ef7c49eb307e480bad781b3e24becc81a73",
+    "sha": "c716dd106bd9a8d6a75fb2fcad15db1f05ae35f8",
     "source": "ncmake"
   },
   "lint-php-cs.yml": {
@@ -53,6 +83,16 @@
     "hash": "0465507ffccdd64dd4f0c9bac4722b06492515d9ce66f4b3ea446588a70bfaf7",
     "sha": "59ac229ce72aaf0d3a45cdfc0c7ef83634b72039",
     "source": "nextcloud"
+  },
+  "lint-routes.yml": {
+    "hash": "c55edd519bdec98562a718b4cde6789503977da65ae54ed1dc9bbe090260303c",
+    "sha": "9ebc741eaf6e225091424bd99ea8b57af94b3610",
+    "source": "ncmake"
+  },
+  "lint-secrets.yml": {
+    "hash": "81d9e52efd24ebbcef2b8b14fd44e94eb2b9e692f898dd8511040855be20ac25",
+    "sha": "38c88f28ae7a32c0fe58d7a289693c828cf7415c",
+    "source": "ncmake"
   },
   "lint-version.yml": {
     "hash": "b62001b511599662b3f314922f8357c816268523bba0ea554ae2ddee3bb8b17e",
