@@ -9,6 +9,16 @@
     "sha": "d975d25ec6aa3df0fe6337abd8c6ce887b17c86c",
     "source": "ncmake"
   },
+  "github-changes.yml": {
+    "hash": "6a30cd6947df8731d23d20406c9075f3cfa3e0a327af9eb4025f6527d8d1f980",
+    "sha": "50f68fc316743e9402873508f938c2c833d99bc4",
+    "source": "ncmake"
+  },
+  "install-test.yml": {
+    "hash": "fbff898a52b0081aa5adde3d88807549acfeec9aa56b865efb4b9319828cfa86",
+    "sha": "5c8712dd5fd91065a5c5c6a8365120286a305292",
+    "source": "ncmake"
+  },
   "lint-actions-security.yml": {
     "hash": "dbe9b542fe5a265d546eb13b762d84252387dd467061614445921e827f91d26d",
     "sha": "c85035df1790e19326da69f0fef0345e8c50f585",
@@ -52,6 +62,11 @@
   "lint-yaml.yml": {
     "hash": "3b962c85b87e6cb8bb4a3fcac1a55cdeb843861327ebd00b8172891e64e0007d",
     "sha": "8c0e719d3e84f9eb591c7651ce72645fd85f8988",
+    "source": "ncmake"
+  },
+  "profile.yml": {
+    "hash": "117b419f9c924673affc0c8bba3e49232092091c73e2626c20223476c21b08c2",
+    "sha": "c929295165cff0ec54b3dac59a4a568f0f6346fb",
     "source": "ncmake"
   },
   "psalm.yml": {
