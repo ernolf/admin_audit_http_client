@@ -67,7 +67,7 @@ Every entry starts with the request ID: the ID of the server request that trigge
 
 Plain-text example:
 
-```
+```text
 gkAokgFCiaAKp30GwoTn-a3f9bc12 2026-05-05T14:23:01+00:00 GET https://example.com/feed HTTP/2 200 compressed=4821 decompressed=18944 ratio=0.25 encoding=br Hdrs=Host,Accept-Encoding,User-Agent "Nextcloud/32 ..."
 ```
 
@@ -140,7 +140,7 @@ Background and data-flow notes: [Architecture & Roadmap](https://gist.github.com
 
 ## Credits
 
-* **Author & Maintainer:** [[ernolf] Raphael Gradenwitz](https://github.com/ernolf)
+- **Author & Maintainer:** [[ernolf] Raphael Gradenwitz](https://github.com/ernolf)
 
 ## License
 
