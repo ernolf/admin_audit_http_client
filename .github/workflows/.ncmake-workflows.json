@@ -90,8 +90,8 @@
     "source": "nextcloud"
   },
   "lint-routes.yml": {
-    "hash": "c55edd519bdec98562a718b4cde6789503977da65ae54ed1dc9bbe090260303c",
-    "sha": "9ebc741eaf6e225091424bd99ea8b57af94b3610",
+    "hash": "5852f7a92dfb26a628496729fe2e71333e7dcf9541995fbc3e4a71a3d0fb026d",
+    "sha": "0fb5d1d0fb18d4ef16a75e78a4ec68d5dc469ee6",
     "source": "ncmake"
   },
   "lint-secrets.yml": {
